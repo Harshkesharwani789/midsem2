@@ -1,0 +1,81 @@
+{
+  "student_metadata": {
+    "name": "Harsh Gupta",
+    "roll_number": "230093",
+    "course": "Advanced Machine Learning",
+    "exam": "Mid-Semester Examination",
+    "part": "Part A",
+    "submission_date": "2026-03-03"
+  },
+  "llm_tools_used": [
+    {
+      "tool_name": "ChatGPT",
+      "model": "GPT-5",
+      "provider": "OpenAI"
+    }
+  ],
+  "full_llm_interaction_log": [
+    {
+      "interaction_id": 1,
+      "date": "2026-03-03",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5",
+      "purpose": "Checking whether the selected paper satisfies all Part A constraints (venue, year, method alignment, reproducibility).",
+      "prompt": "Learning Structural SVMs with Latent Variables (ICML 2009) check for all the criteria i have given and give link",
+      "llm_response_used": "Yes",
+      "how_it_helped": "The response helped verify that the paper satisfies the CORE A* venue requirement, publication year constraint (2009–2012), methodological alignment with SVMs, and CPU feasibility.",
+      "student_verification": "I verified the venue and year directly from the ICML 2009 proceedings page and the PDF header. I checked that the method is clearly an extension of Structural SVMs and not deep learning. I confirmed that experiments can be simplified and run on CPU.",
+      "confidence_level": 5
+    },
+    {
+      "interaction_id": 2,
+      "date": "2026-03-03",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5",
+      "purpose": "Evaluating reproducibility and dataset constraints.",
+      "prompt": "check for all the criteria i have given",
+      "llm_response_used": "Yes",
+      "how_it_helped": "Helped break down the rules one by one and check dataset availability, compute feasibility, and prohibited conditions.",
+      "student_verification": "I read Sections 4 and 5 of the paper to confirm optimization method (CCCP) and experimental datasets. I ensured no proprietary or restricted datasets were required and that experiments can be adapted to smaller datasets.",
+      "confidence_level": 4
+    },
+    {
+      "interaction_id": 3,
+      "date": "2026-03-03",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5",
+      "purpose": "Generating properly formatted JSON according to exam guidelines.",
+      "prompt": "give me json",
+      "llm_response_used": "Yes",
+      "how_it_helped": "Helped structure the JSON file according to the exact format required in the exam document.",
+      "student_verification": "I compared the generated structure with the official format provided in the exam instructions and ensured all required sections are included.",
+      "confidence_level": 5
+    }
+  ],
+  "top_5_prompts": [
+    {
+      "rank": 1,
+      "interaction_id": 1,
+      "prompt": "Learning Structural SVMs with Latent Variables (ICML 2009) check for all the criteria i have given and give link",
+      "why_important": "This was crucial to confirm the paper strictly satisfies venue, year, and methodological constraints before final submission."
+    },
+    {
+      "rank": 2,
+      "interaction_id": 2,
+      "prompt": "check for all the criteria i have given",
+      "why_important": "Ensured detailed rule-by-rule validation including reproducibility and compute feasibility."
+    },
+    {
+      "rank": 3,
+      "interaction_id": 3,
+      "prompt": "give me json",
+      "why_important": "Ensured compliance with the mandatory structured LLM disclosure format."
+    }
+  ],
+  "student_declaration": {
+    "statement": "I declare that this JSON file contains a complete and honest record of my LLM usage for Part A.",
+    "understanding_acknowledged": true,
+    "signature": "Harsh Gupta",
+    "date": "2026-03-03"
+  }
+}
